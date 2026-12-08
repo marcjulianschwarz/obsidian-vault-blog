@@ -7,6 +7,7 @@ blog-tags:
   - SmartHome
   - Hardware
   - Raycast
+  - DIY
 blog-skip: false
 ---
 ## Project Overview
